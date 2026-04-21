@@ -1,0 +1,64 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "toc_visible": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "skZC1-o_go2-",
+        "outputId": "8c7ae68d-a86c-405f-aba9-d43c74cf92b9"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "jauh\n"
+          ]
+        }
+      ],
+      "source": [
+        "jarak =\"10 km\"\n",
+        "if(jarak > \"4 km\"):\n",
+        "  print (\"jauh\")\n",
+        "elif(jarak < \"2 km\"):\n",
+        "  print (\"jauh\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "IPQyADq0i2A8"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "6YUTAjMdh5g0"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
